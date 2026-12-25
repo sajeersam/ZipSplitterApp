@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized split ZIP archive icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,28h52c3.3,0 6,2.7 6,6v16H22V34C22,30.7 24.7,28 28,28z" />
+    <path
+        android:fillColor="#9CF1F0"
+        android:pathData="M22,58h64v16c0,3.3 -2.7,6 -6,6H28c-3.3,0 -6,-2.7 -6,-6V58z" />
+    <!-- Zipper teeth -->
+    <path
+        android:fillColor="#006A6A"
+        android:pathData="M50,30h8v5h-8zM50,39h8v5h-8zM50,62h8v5h-8zM50,71h8v5h-8z" />
+    <!-- Cut line accent -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M18,52.5h72v3H18z" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_split"
+        android:icon="@drawable/ic_split"
+        android:title="@string/nav_split" />
+    <item
+        android:id="@+id/nav_zip"
+        android:icon="@drawable/ic_zip"
+        android:title="@string/nav_zip" />
+    <item
+        android:id="@+id/nav_unzip"
+        android:icon="@drawable/ic_unzip"
+        android:title="@string/nav_unzip" />
+</menu>

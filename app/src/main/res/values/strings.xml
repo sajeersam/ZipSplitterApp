@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZipSplitter</string>
+    <string name="app_subtitle">Split, Zip &amp; Unzip Archives</string>
+    <string name="lang_switch_label">മലയാളം</string>
+
+    <!-- Navigation -->
+    <string name="nav_split">Split ZIP</string>
+    <string name="nav_zip">Zip</string>
+    <string name="nav_unzip">Unzip / Join</string>
+
+    <!-- Destination Bar -->
+    <string name="output_folder_label">Save to:</string>
+    <string name="output_folder_default">Downloads/ZipSplitter</string>
+    <string name="btn_change_folder">Change</string>
+    <string name="btn_reset_folder">Reset</string>
+
+    <!-- Split Tab -->
+    <string name="split_title">Split a ZIP File</string>
+    <string name="split_desc">Cut any ZIP file into smaller parts of your exact desired size.</string>
+    <string name="btn_pick_zip_to_split">Select ZIP File</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="chunk_size_label">Part Size</string>
+    <string name="chunk_size_hint">e.g. 10</string>
+    <string name="unit_kb">KB</string>
+    <string name="unit_mb">MB</string>
+    <string name="unit_gb">GB</string>
+    <string name="split_format_label">Split Format</string>
+    <string name="format_binary">Exact Part Split (.zip.001, .zip.002…)</string>
+    <string name="format_binary_desc">Fastest, zero recompression, exact size limit</string>
+    <string name="format_pkware">Standard Split ZIP (.z01, .z02, .zip)</string>
+    <string name="format_pkware_desc">Multi-volume ZIP (min 64 KB per part)</string>
+    <string name="estimated_parts_fmt">Will create ~%1$d parts (%2$s each)</string>
+    <string name="single_part_warning">Chunk size is larger than or equal to file size (1 part).</string>
+    <string name="btn_start_split">Split ZIP File</string>
+
+    <!-- Zip Tab -->
+    <string name="zip_title">Create ZIP Archive</string>
+    <string name="zip_desc">Compress files or an entire folder into a ZIP, with optional splitting.</string>
+    <string name="btn_pick_files">Add Files</string>
+    <string name="btn_pick_folder">Pick Folder</string>
+    <string name="btn_clear">Clear</string>
+    <string name="selected_items_fmt">%1$d items selected (%2$s)</string>
+    <string name="selected_folder_fmt">Folder: %1$s</string>
+    <string name="archive_name_label">Output ZIP Filename</string>
+    <string name="archive_name_hint">archive.zip</string>
+    <string name="compression_label">Compression Level</string>
+    <string name="comp_store">Store</string>
+    <string name="comp_fast">Fast</string>
+    <string name="comp_normal">Normal</string>
+    <string name="comp_max">Maximum</string>
+    <string name="switch_split_while_zip">Split into parts while zipping</string>
+    <string name="btn_create_zip">Create ZIP</string>
+
+    <!-- Unzip & Join Tab -->
+    <string name="unzip_title">Unzip &amp; Join Parts</string>
+    <string name="mode_unzip_single">Unzip .zip</string>
+    <string name="mode_join_parts">Join Split Parts</string>
+    <string name="btn_pick_zip_to_unzip">Select .zip File</string>
+    <string name="zip_preview_header_fmt">Contains %1$d files (%2$s uncompressed)</string>
+    <string name="btn_extract_zip">Extract ZIP</string>
+
+    <string name="join_desc">Select all split parts (.zip.001, .zip.002… or .z01, .zip) or pick the folder containing them.</string>
+    <string name="btn_pick_parts">Select Split Parts</string>
+    <string name="btn_pick_parts_folder">Pick Parts Folder</string>
+    <string name="parts_detected_fmt">%1$d parts ready (%2$s) • %3$s</string>
+    <string name="format_tag_binary">Binary Split</string>
+    <string name="format_tag_pkware">Split ZIP (.z01/.zip)</string>
+    <string name="btn_merge_and_unzip">Merge &amp; Unzip</string>
+    <string name="btn_merge_only">Merge to Single .zip</string>
+
+    <!-- Progress & Result -->
+    <string name="working_title">Processing…</string>
+    <string name="preparing_files">Preparing files…</string>
+    <string name="saving_output">Saving output files…</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="result_success_title">Completed Successfully</string>
+    <string name="result_summary_fmt">%1$d files • %2$s saved to %3$s</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_done">Dismiss</string>
+    <string name="operation_cancelled">Operation cancelled.</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="err_pick_zip_first">Please select a ZIP file first.</string>
+    <string name="err_invalid_size">Please enter a valid positive part size.</string>
+    <string name="err_min_size_pkware">Standard Split ZIP (.z01/.zip) requires at least 64 KB per part.</string>
+    <string name="err_min_size_binary">Part size must be at least 1 KB.</string>
+    <string name="err_no_files_to_zip">Please select files or a folder to zip.</string>
+    <string name="err_no_parts_selected">Please select split part files first.</string>
+    <string name="err_no_parts_in_folder">No split part files (.001, .z01, .zip) found in that folder.</string>
+    <string name="err_share_unavailable">Unable to share these files directly.</string>
+    <string name="share_chooser_title">Share Archive Files</string>
+</resources>

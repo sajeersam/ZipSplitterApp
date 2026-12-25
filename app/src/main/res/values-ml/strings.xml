@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">സിപ്പ് സ്പ്ലിറ്റർ</string>
+    <string name="app_subtitle">സിപ്പ് മുറിക്കുക • സിപ്പ് • അൺസിപ്പ്</string>
+    <string name="lang_switch_label">English</string>
+
+    <!-- Navigation -->
+    <string name="nav_split">മുറിക്കുക</string>
+    <string name="nav_zip">സിപ്പ്</string>
+    <string name="nav_unzip">അൺസിപ്പ്</string>
+
+    <!-- Destination Bar -->
+    <string name="output_folder_label">സേവ് ചെയ്യുന്ന ഇടം:</string>
+    <string name="output_folder_default">Downloads/ZipSplitter</string>
+    <string name="btn_change_folder">മാറ്റുക</string>
+    <string name="btn_reset_folder">റീസെറ്റ്</string>
+
+    <!-- Split Tab -->
+    <string name="split_title">സിപ്പ് ഫയൽ മുറിക്കുക</string>
+    <string name="split_desc">ഏത് സിപ്പ് ഫയലും നിങ്ങൾ പറയുന്ന സൈസിൽ പല കഷ്ണങ്ങളാക്കി മുറിക്കാം.</string>
+    <string name="btn_pick_zip_to_split">സിപ്പ് ഫയൽ തിരഞ്ഞെടുക്കുക</string>
+    <string name="no_file_selected">ഫയൽ തിരഞ്ഞെടുത്തിട്ടില്ല</string>
+    <string name="chunk_size_label">ഓരോ കഷ്ണത്തിന്റെയും സൈസ്</string>
+    <string name="chunk_size_hint">ഉദാ: 10</string>
+    <string name="unit_kb">KB</string>
+    <string name="unit_mb">MB</string>
+    <string name="unit_gb">GB</string>
+    <string name="split_format_label">മുറിക്കുന്ന രീതി</string>
+    <string name="format_binary">കൃത്യമായ കഷ്ണങ്ങൾ (.zip.001, .zip.002…)</string>
+    <string name="format_binary_desc">വളരെ വേഗം, കൃത്യമായ ഫയൽ സൈസ് പരിധി</string>
+    <string name="format_pkware">സ്റ്റാൻഡേർഡ് സ്പ്ലിറ്റ് സിപ്പ് (.z01, .z02, .zip)</string>
+    <string name="format_pkware_desc">മൾട്ടി-വോളിയം സിപ്പ് (കുറഞ്ഞത് 64 KB)</string>
+    <string name="estimated_parts_fmt">ഏകദേശം %1$d കഷ്ണങ്ങൾ ഉണ്ടാകും (%2$s വീതം)</string>
+    <string name="single_part_warning">നൽകിയ സൈസ് ഫയലിനേക്കാൾ വലുതാണ് (1 കഷ്ണം മാത്രമേ ഉണ്ടാകൂ).</string>
+    <string name="btn_start_split">സിപ്പ് മുറിക്കുക</string>
+
+    <!-- Zip Tab -->
+    <string name="zip_title">സിപ്പ് ഫയൽ ഉണ്ടാക്കുക</string>
+    <string name="zip_desc">ഫയലുകളോ ഫോൾഡറോ സിപ്പ് ആക്കാം, വേണമെങ്കിൽ ഉടൻ തന്നെ കഷ്ണങ്ങളാക്കാം.</string>
+    <string name="btn_pick_files">ഫയലുകൾ ചേർക്കുക</string>
+    <string name="btn_pick_folder">ഫോൾഡർ</string>
+    <string name="btn_clear">മായ്ക്കുക</string>
+    <string name="selected_items_fmt">%1$d ഫയലുകൾ തിരഞ്ഞെടുത്തു (%2$s)</string>
+    <string name="selected_folder_fmt">ഫോൾഡർ: %1$s</string>
+    <string name="archive_name_label">സിപ്പ് ഫയലിന്റെ പേര്</string>
+    <string name="archive_name_hint">archive.zip</string>
+    <string name="compression_label">കംപ്രഷൻ ലെവൽ</string>
+    <string name="comp_store">സ്റ്റോർ</string>
+    <string name="comp_fast">വേഗം</string>
+    <string name="comp_normal">സാധാരണം</string>
+    <string name="comp_max">പരമാവധി</string>
+    <string name="switch_split_while_zip">സിപ്പ് ചെയ്യുമ്പോൾ തന്നെ കഷ്ണങ്ങളാക്കുക</string>
+    <string name="btn_create_zip">സിപ്പ് ഉണ്ടാക്കുക</string>
+
+    <!-- Unzip & Join Tab -->
+    <string name="unzip_title">അൺസിപ്പ് &amp; യോജിപ്പിക്കുക</string>
+    <string name="mode_unzip_single">അൺസിപ്പ് (.zip)</string>
+    <string name="mode_join_parts">കഷ്ണങ്ങൾ യോജിപ്പിക്കുക</string>
+    <string name="btn_pick_zip_to_unzip">.zip ഫയൽ തിരഞ്ഞെടുക്കുക</string>
+    <string name="zip_preview_header_fmt">%1$d ഫയലുകൾ ഉണ്ട് (%2$s ആകെ സൈസ്)</string>
+    <string name="btn_extract_zip">അൺസിപ്പ് ചെയ്യുക</string>
+
+    <string name="join_desc">മുറിച്ച എല്ലാ കഷ്ണങ്ങളും (.zip.001, .zip.002… അല്ലെങ്കിൽ .z01, .zip) അല്ലെങ്കിൽ അവയുള്ള ഫോൾഡർ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="btn_pick_parts">കഷ്ണങ്ങൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="btn_pick_parts_folder">ഫോൾഡർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="parts_detected_fmt">%1$d കഷ്ണങ്ങൾ തയ്യാർ (%2$s) • %3$s</string>
+    <string name="format_tag_binary">ബൈനറി സ്പ്ലിറ്റ്</string>
+    <string name="format_tag_pkware">സ്പ്ലിറ്റ് സിപ്പ് (.z01/.zip)</string>
+    <string name="btn_merge_and_unzip">യോജിപ്പിച്ച് അൺസിപ്പ് ചെയ്യുക</string>
+    <string name="btn_merge_only">ഒറ്റ .zip ആക്കുക</string>
+
+    <!-- Progress & Result -->
+    <string name="working_title">പ്രവർത്തിക്കുന്നു…</string>
+    <string name="preparing_files">ഫയലുകൾ തയ്യാറാക്കുന്നു…</string>
+    <string name="saving_output">ഫയലുകൾ സേവ് ചെയ്യുന്നു…</string>
+    <string name="btn_cancel">റദ്ദാക്കുക</string>
+    <string name="result_success_title">വിജയകരമായി പൂർത്തിയായി</string>
+    <string name="result_summary_fmt">%1$d ഫയലുകൾ • %2$s (%3$s)</string>
+    <string name="btn_share">പങ്കിടുക</string>
+    <string name="btn_done">അടയ്ക്കുക</string>
+    <string name="operation_cancelled">പ്രക്രിയ റദ്ദാക്കി.</string>
+    <string name="error_prefix">പിശക്: %1$s</string>
+    <string name="err_pick_zip_first">ആദ്യം ഒരു സിപ്പ് ഫയൽ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="err_invalid_size">ശരിയായ ഒരു ഫയൽ സൈസ് നൽകുക.</string>
+    <string name="err_min_size_pkware">സ്റ്റാൻഡേർഡ് സ്പ്ലിറ്റ് സിപ്പിന് കുറഞ്ഞത് 64 KB സൈസ് വേണം.</string>
+    <string name="err_min_size_binary">കഷ്ണത്തിന്റെ സൈസ് കുറഞ്ഞത് 1 KB ആയിരിക്കണം.</string>
+    <string name="err_no_files_to_zip">സിപ്പ് ചെയ്യാൻ ഫയലുകളോ ഫോൾഡറോ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="err_no_parts_selected">ആദ്യം മുറിച്ച കഷ്ണങ്ങൾ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="err_no_parts_in_folder">ആ ഫോൾഡറിൽ സ്പ്ലിറ്റ് ഫയലുകൾ (.001, .z01, .zip) കണ്ടെത്തിയില്ല.</string>
+    <string name="err_share_unavailable">ഈ ഫയലുകൾ നേരിട്ട് പങ്കിടാൻ കഴിഞ്ഞില്ല.</string>
+    <string name="share_chooser_title">ഫയലുകൾ പങ്കിടുക</string>
+</resources>
