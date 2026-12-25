@@ -24,7 +24,8 @@ An Android APK application (Kotlin + Material 3) to **split ZIP files into exact
 
 ## Download APK
 
-Download the signed APK (`ZipSplitter-v1.0.0.apk`) from the [Releases](../../releases/latest) page.
+- **Direct Download (Signed v1.0.0 APK — 4.8 MB):** [ZipSplitter-v1.0.0.apk](https://github.com/sajeersam/ZipSplitterApp/raw/main/releases/ZipSplitter-v1.0.0.apk)
+- **Releases Page:** [GitHub Releases](https://github.com/sajeersam/ZipSplitterApp/releases)
 
 ## Build from Source
 

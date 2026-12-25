@@ -4,6 +4,7 @@ build/
 app/build/
 captures/
 *.apk
+!releases/*.apk
 *.aab
 *.ap_
 
